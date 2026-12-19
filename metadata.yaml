@@ -1,4 +1,7 @@
-homepage: 'https://github.com/azatarm-prog/documarium-gtm-template'
+homepage: 'https://documarium.com'
+documentation: 'https://github.com/azatarm-prog/documarium-gtm-template#readme'
 versions:
+  - sha: '91c937073ab33abe731e91552bfe97fed5819336'
+    changeNotes: 'Adds gallery categories and a setup README.'
   - sha: 'd7121166d3e3fbf82c708340e9d4dad06a3addfd'
     changeNotes: 'First release: loads the Documarium cookie banner with Consent Mode defaults set to denied.'
