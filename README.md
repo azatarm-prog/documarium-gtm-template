@@ -23,7 +23,7 @@ If the banner key is not 12 lowercase letters and digits, the tag fails and sets
 ## Permissions
 
 - Injects scripts only from `https://consent.documarium.com/s/*.js`.
-- Reads and writes `dataLayer`; reads, writes and may call `gtag`; writes `__dmLoadedByGtm`.
+- Writes `__dmLoadedByGtm` (nothing else in the page: it does not read or call `dataLayer` or `gtag`).
 - Writes the seven Consent Mode types listed above.
 
 ## Support
