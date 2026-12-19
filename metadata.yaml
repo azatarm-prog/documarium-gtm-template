@@ -1,0 +1,4 @@
+homepage: 'https://github.com/azatarm-prog/documarium-gtm-template'
+versions:
+  - sha: 'REPLACE-WITH-THE-FULL-COMMIT-SHA-OF-THE-RELEASE'
+    changeNotes: 'First release: loads the Documarium cookie banner with Consent Mode defaults set to denied.'
