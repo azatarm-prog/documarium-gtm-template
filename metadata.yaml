@@ -1,6 +1,8 @@
 homepage: 'https://documarium.com'
 documentation: 'https://github.com/azatarm-prog/documarium-gtm-template#readme'
 versions:
+  - sha: '371c72e60d0937618131b2fc702c224ce5e0f4a7'
+    changeNotes: 'Clearer description of the 500 ms wait.'
   - sha: 'bbdd0ee1df1d5ff8f68391a65c096eda3e509099'
     changeNotes: 'Title Case name and a setup link in the description.'
   - sha: '91c937073ab33abe731e91552bfe97fed5819336'
