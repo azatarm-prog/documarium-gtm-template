@@ -1,37 +1,33 @@
 # Documarium cookie banner, Tag Manager template
 
-A Google Tag Manager tag template that loads a Documarium cookie banner. It sets Consent Mode
-defaults to denied for everything except `security_storage` (with `wait_for_update: 500`), tells
-the banner that Tag Manager loaded it, and injects `https://consent.documarium.com/s/<key>.js`.
+This Google Tag Manager tag template loads a Documarium cookie banner on your site.
 
-Fire it on **Consent Initialization - All Pages**, with the banner key from the banner's Install
-card as its only field.
+When it fires, it:
 
-## Files
+1. Sets Google Consent Mode defaults to `denied` for `ad_storage`, `ad_user_data`,
+   `ad_personalization`, `analytics_storage`, `functionality_storage` and
+   `personalization_storage`, and to `granted` for `security_storage`, with
+   `wait_for_update: 500`.
+2. Sets `window.__dmLoadedByGtm`, so the banner knows Tag Manager loaded it.
+3. Loads `https://consent.documarium.com/s/<banner key>.js`.
 
-- `template.tpl`: the template, with its permissions and its tests.
-- `metadata.yaml`: the gallery's listing file. Replace the two `REPLACE-WITH-…` values.
-- `LICENSE`: Apache-2.0, as the gallery requires. Fill in the year and the copyright owner.
-- `thumbnail.png`: the Documarium app icon, scaled, not redrawn.
+## Setup
 
-## Submitting it (the owner's steps)
+1. Add the template to your container from the Community Template Gallery.
+2. Create a tag from it and paste your banner key (12 lowercase letters and digits). You find
+   the key on your banner's Install card in Documarium.
+3. Fire the tag on **Consent Initialization - All Pages**.
 
-1. Create a public GitHub repository under your account and put these files at its root.
-2. In Tag Manager, open Templates, New, the three-dot menu, Import, choose `template.tpl`, and
-   press Run tests on the Tests tab. They should all pass.
-   The tests mock `injectScript`, so they cannot tell whether Tag Manager accepts the pattern
-   `https://consent.documarium.com/s/*.js` (a wildcard in the middle of a path). Check it once in
-   Preview on a test container; if it is refused, narrow the permission to the prefix
-   `https://consent.documarium.com/s/`.
-   The listing's icon comes from the template's Info tab, not from `thumbnail.png`: set it there
-   (or paste the image into `brand.thumbnail`) before you submit.
-3. Put the repository's address in `metadata.yaml`'s `homepage`, the full commit SHA you want
-   listed in `sha`, commit, and push.
-4. Submit the repository at https://tagmanager.google.com/gallery/#/developers.
-5. After Google lists it, tell Claude. Flipping `GTM_TEMPLATE_LISTED` in
-   `src/modules/cookies/domain/copy.ts` shows the template line in the dashboard and in the
-   setup text.
+## Permissions
 
-The template needs these permissions: it may inject only `https://consent.documarium.com/s/*.js`,
-read and write `dataLayer` and `gtag`, write `__dmLoadedByGtm`, and write the seven Consent Mode
-types (`security_storage` included).
+- Injects scripts only from `https://consent.documarium.com/s/*.js`.
+- Reads and writes `dataLayer` and `gtag`, and writes `__dmLoadedByGtm`.
+- Writes the seven Consent Mode types listed above.
+
+## Support
+
+Open an issue in this repository.
+
+## License
+
+Apache-2.0, see `LICENSE`.
