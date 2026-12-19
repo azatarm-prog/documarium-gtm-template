@@ -1,6 +1,8 @@
 homepage: 'https://documarium.com'
 documentation: 'https://github.com/azatarm-prog/documarium-gtm-template#readme'
 versions:
+  - sha: 'bbdd0ee1df1d5ff8f68391a65c096eda3e509099'
+    changeNotes: 'Title Case name and a setup link in the description.'
   - sha: '91c937073ab33abe731e91552bfe97fed5819336'
     changeNotes: 'Adds gallery categories and a setup README.'
   - sha: 'd7121166d3e3fbf82c708340e9d4dad06a3addfd'
