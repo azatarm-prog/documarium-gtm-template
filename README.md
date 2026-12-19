@@ -11,6 +11,8 @@ When it fires, it:
 2. Sets `window.__dmLoadedByGtm`, so the banner knows Tag Manager loaded it.
 3. Loads `https://consent.documarium.com/s/<banner key>.js`.
 
+If the banner key is not 12 lowercase letters and digits, the tag fails and sets nothing.
+
 ## Setup
 
 1. Add the template to your container from the Community Template Gallery.
