@@ -1,4 +1,4 @@
-# Documarium cookie banner, Tag Manager template
+# Documarium Cookie Banner, Tag Manager template
 
 This Google Tag Manager tag template loads a Documarium cookie banner on your site.
 
@@ -21,7 +21,7 @@ When it fires, it:
 ## Permissions
 
 - Injects scripts only from `https://consent.documarium.com/s/*.js`.
-- Reads and writes `dataLayer` and `gtag`, and writes `__dmLoadedByGtm`.
+- Reads and writes `dataLayer`; reads, writes and may call `gtag`; writes `__dmLoadedByGtm`.
 - Writes the seven Consent Mode types listed above.
 
 ## Support

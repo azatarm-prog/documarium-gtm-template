@@ -13,7 +13,7 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "Documarium cookie banner",
+  "displayName": "Documarium Cookie Banner",
   "brand": {
     "id": "brand_dummy",
     "displayName": "Documarium",
@@ -23,7 +23,7 @@ ___INFO___
     "TAG_MANAGEMENT",
     "PERSONALIZATION"
   ],
-  "description": "Loads your Documarium cookie banner. It sets Consent Mode to denied for everything except security storage, waits up to 500 ms for the banner to say what a visitor chose, then loads the banner. Fire it on Consent Initialization - All Pages.",
+  "description": "Loads your Documarium cookie banner. It sets Consent Mode to denied for everything except security storage, waits up to 500 ms for the banner to say what a visitor chose, then loads the banner. Fire it on Consent Initialization - All Pages. Setup and support: https://github.com/azatarm-prog/documarium-gtm-template",
   "containerContexts": [
     "WEB"
   ]
